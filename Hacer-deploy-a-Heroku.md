@@ -4,7 +4,7 @@ Se pueden seguir los pasos de este [link](https://devcenter.heroku.com/articles/
 
 1. Ir a heroku.com y crearse una cuenta.
 2. Instalar Heroku Toolbelt con este comando:
-    wget -O- https://toolbelt.heroku.com/install-ubuntu.sh | sh
+     > wget -O- https://toolbelt.heroku.com/install-ubuntu.sh | sh
 3. Loguarse con:
     heroku login
 4. Agregar el remote del repositorio de heroku a GIT:
