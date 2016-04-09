@@ -8,9 +8,9 @@ Se pueden seguir los pasos de este [link](https://devcenter.heroku.com/articles/
 3. Loguarse con:
     `heroku login`
 4. Agregar el remote del repositorio de heroku a GIT:
-    `git remote add _heroku_ https://git.heroku.com/shared-server.git`
+    `git remote add heroku https://git.heroku.com/shared-server.git`
 
-Éste link se encuentra en https://dashboard.heroku.com/apps/shared-server/settings. El nombre que le pongan puede ser cualquier cosa, pero es el nombre al cual van a pushear. Pueden ver los remote que tienen agregados con:
+Éste link se encuentra en https://dashboard.heroku.com/apps/shared-server/settings. El nombre que le pongan puede ser cualquier cosa, pero es el nombre al cual van a pushear (puede ser otra cosa distinto de _heroku_). Pueden ver los remote que tienen agregados con:
     `git remote`
 
 5. Si se quiere pushear un cambio a Heroku (es decir, hacer un deploy) se debe ingresar:
